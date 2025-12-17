@@ -146,9 +146,9 @@ order_date BETWEEN "2025-11-04" AND "2025-11-05"
 └── README.md         # This file
 ```
 
-## 🔧 主要な実装関数
+## 🔧 Key Implementation Functions
 
-| 関数名 | 説明 |
+| Function Name | Description |
 |--------|------|
 | `create_orders_table()` | Creates a table with a multi-attribute composite key |
 | `insert_sample_data()` | Inserts sample order data |
