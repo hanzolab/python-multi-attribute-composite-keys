@@ -32,6 +32,7 @@ Official AWS blog post：
 
 ## 📋 Requirements
 
+- uv
 - Python 3.13+
 - boto3 1.42.11+
 - AWS Account
