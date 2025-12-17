@@ -1,0 +1,9 @@
+[project]
+name = "python-multi-attribute-composite-keys"
+version = "0.1.0"
+description = "Demonstration of handling multi-attribute composite keys in DynamoDB using Python."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.42.11",
+]
